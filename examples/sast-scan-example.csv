@@ -1,0 +1,9 @@
+Vulnerability ID,Severity,File Path,Line Number,Rule ID,Category,Description,Remediation
+SAST-2024-001,High,src/auth/login.js,45,sql-injection,Injection,SQL Injection vulnerability in user authentication,Use parameterized queries or ORM
+SAST-2024-002,Critical,src/api/users.js,78,hardcoded-secret,Secrets,Hardcoded API key found in source code,Move secrets to environment variables
+SAST-2024-003,Medium,src/utils/validator.js,23,xss,Cross-Site Scripting,Potential XSS vulnerability in input validation,Implement proper input sanitization
+SAST-2024-004,High,src/services/payment.js,156,insecure-crypto,Cryptography,Use of weak cryptographic algorithm (MD5),Use SHA-256 or stronger algorithms
+SAST-2024-005,Low,src/config/database.js,12,insecure-connection,Configuration,Database connection without SSL/TLS,Enable SSL/TLS for database connections
+SAST-2024-006,Medium,src/middleware/auth.js,34,weak-jwt,Authentication,JWT token without expiration time,Set appropriate token expiration
+SAST-2024-007,High,src/controllers/file.js,89,path-traversal,Path Traversal,Potential path traversal vulnerability,Validate and sanitize file paths
+SAST-2024-008,Critical,src/api/admin.js,112,missing-auth,Authorization,Admin endpoint without authentication check,Implement proper authentication

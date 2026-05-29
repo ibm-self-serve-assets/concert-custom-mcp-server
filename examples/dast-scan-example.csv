@@ -1,0 +1,7 @@
+Vulnerability ID,Severity,URL,Method,Parameter,Description,Remediation
+DAST-2024-001,High,https://app.example.com/login,POST,password,SQL Injection vulnerability in login form,Use parameterized queries and input validation
+DAST-2024-002,Critical,https://app.example.com/api/users,GET,id,Authentication bypass allowing unauthorized access,Implement proper authentication checks
+DAST-2024-003,Medium,https://app.example.com/search,GET,query,Cross-Site Scripting (XSS) in search functionality,Sanitize and encode user input
+DAST-2024-004,High,https://app.example.com/upload,POST,file,Unrestricted file upload vulnerability,Validate file types and implement size limits
+DAST-2024-005,Low,https://app.example.com/profile,GET,N/A,Missing security headers (X-Frame-Options),Add appropriate security headers
+DAST-2024-006,Medium,https://app.example.com/api/data,POST,token,Insecure direct object reference,Implement proper authorization checks

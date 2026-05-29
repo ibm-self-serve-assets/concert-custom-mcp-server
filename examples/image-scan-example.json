@@ -1,0 +1,191 @@
+{
+  "matches": [
+    {
+      "vulnerability": {
+        "id": "CVE-2023-1234",
+        "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-1234",
+        "namespace": "nvd:cpe",
+        "severity": "High",
+        "urls": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2023-1234"
+        ],
+        "description": "Example vulnerability in package",
+        "cvss": [
+          {
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "metrics": {
+              "baseScore": 9.8,
+              "exploitabilityScore": 3.9,
+              "impactScore": 5.9
+            }
+          }
+        ],
+        "fix": {
+          "versions": [
+            "1.2.4"
+          ],
+          "state": "fixed"
+        }
+      },
+      "relatedVulnerabilities": [],
+      "matchDetails": [
+        {
+          "type": "exact-direct-match",
+          "matcher": "dpkg-matcher",
+          "searchedBy": {
+            "distro": {
+              "type": "ubuntu",
+              "version": "20.04"
+            },
+            "namespace": "ubuntu:20.04",
+            "package": {
+              "name": "libssl1.1",
+              "version": "1.1.1f-1ubuntu2"
+            }
+          },
+          "found": {
+            "versionConstraint": "< 1.1.1f-1ubuntu2.1 (deb)"
+          }
+        }
+      ],
+      "artifact": {
+        "name": "libssl1.1",
+        "version": "1.1.1f-1ubuntu2",
+        "type": "deb",
+        "locations": [
+          {
+            "path": "/var/lib/dpkg/status",
+            "layerID": "sha256:abcd1234"
+          }
+        ],
+        "language": "",
+        "licenses": [],
+        "cpes": [
+          "cpe:2.3:a:openssl:openssl:1.1.1f:*:*:*:*:*:*:*"
+        ],
+        "purl": "pkg:deb/ubuntu/libssl1.1@1.1.1f-1ubuntu2?arch=amd64&distro=ubuntu-20.04"
+      }
+    }
+  ],
+  "source": {
+    "type": "image",
+    "target": {
+      "userInput": "nginx:latest",
+      "imageID": "sha256:abcd1234efgh5678",
+      "manifestDigest": "sha256:1234567890abcdef",
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "tags": [
+        "nginx:latest"
+      ],
+      "imageSize": 142000000,
+      "layers": [
+        {
+          "mediaType": "application/vnd.docker.image.rootfs.diff.tar.gzip",
+          "digest": "sha256:layer1",
+          "size": 50000000
+        }
+      ],
+      "manifest": "...",
+      "config": "...",
+      "repoDigests": [
+        "nginx@sha256:1234567890abcdef"
+      ],
+      "architecture": "amd64",
+      "os": "linux"
+    }
+  },
+  "distro": {
+    "name": "ubuntu",
+    "version": "20.04",
+    "idLike": [
+      "debian"
+    ]
+  },
+  "descriptor": {
+    "name": "grype",
+    "version": "0.65.0",
+    "configuration": {
+      "configPath": "",
+      "output": "json",
+      "file": "",
+      "distro": "",
+      "add-cpes-if-none": false,
+      "output-template-file": "",
+      "quiet": false,
+      "check-for-app-update": true,
+      "only-fixed": false,
+      "only-notfixed": false,
+      "platform": "",
+      "search": {
+        "scope": "Squashed",
+        "unindexed-archives": false,
+        "indexed-archives": true
+      },
+      "ignore": [],
+      "exclude": [],
+      "db": {
+        "cache-dir": "",
+        "update-url": "https://toolbox-data.anchore.io/grype/databases/listing.json",
+        "ca-cert": "",
+        "auto-update": true,
+        "validate-by-hash-on-start": false,
+        "validate-age": true,
+        "max-allowed-built-age": 432000000000000
+      },
+      "externalSources": {
+        "enable": false,
+        "maven": {
+          "searchUpstreamBySha1": true,
+          "baseUrl": "https://search.maven.org/solrsearch/select"
+        }
+      },
+      "match": {
+        "java": {
+          "using-cpes": true
+        },
+        "dotnet": {
+          "using-cpes": true
+        },
+        "golang": {
+          "using-cpes": true
+        },
+        "javascript": {
+          "using-cpes": false
+        },
+        "python": {
+          "using-cpes": true
+        },
+        "ruby": {
+          "using-cpes": true
+        },
+        "rust": {
+          "using-cpes": true
+        },
+        "stock": {
+          "using-cpes": true
+        }
+      },
+      "fail-on-severity": "",
+      "registry": {
+        "insecure-skip-tls-verify": false,
+        "insecure-use-http": false,
+        "auth": []
+      },
+      "log": {
+        "structured": false,
+        "level": "error",
+        "file": ""
+      },
+      "show-suppressed": false,
+      "by-cve": false
+    },
+    "db": {
+      "built": "2024-01-15T08:15:56Z",
+      "schemaVersion": 5,
+      "location": "/Users/user/Library/Caches/grype/db/5",
+      "checksum": "sha256:abc123",
+      "error": null
+    }
+  }
+}

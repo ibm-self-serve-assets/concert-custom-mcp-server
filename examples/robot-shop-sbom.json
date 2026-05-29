@@ -1,0 +1,164 @@
+{
+  "bomFormat": "ConcertDef",
+  "specVersion": "1.0.2",
+  "metadata": {
+    "timestamp": "2026-02-19T06:25:40Z",
+    "type": "application",
+    "component": {
+      "name": "robot-shop",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "build:robot-shop",
+      "type": "build",
+      "name": "robot-shop",
+      "version": "1.0.0",
+      "components": [
+        {
+          "bom-ref": "container:robotshop/rs-cart",
+          "type": "container",
+          "name": "robotshop/rs-cart",
+          "uri": "index.docker.io/robotshop/rs-cart@sha256:388349d5cb3ccc14a192c345bfd42596920737db35d6a03a27457f6682710a37",
+          "tag": "latest",
+          "digest": "sha256:388349d5cb3ccc14a192c345bfd42596920737db35d6a03a27457f6682710a37",
+          "properties": [
+            {
+              "name": "scan_source",
+              "value": "trivy"
+            },
+            {
+              "name": "scan_date",
+              "value": "2026-02-12T17:56:41+00:00"
+            }
+          ]
+        },
+        {
+          "bom-ref": "container:robotshop/rs-mysql-db",
+          "type": "container",
+          "name": "robotshop/rs-mysql-db",
+          "uri": "index.docker.io/robotshop/rs-mysql-db@sha256:2355f9700d771f4326169d7d370ad1824d2d410876036f77342d9663d80f893b",
+          "tag": "latest",
+          "digest": "sha256:2355f9700d771f4326169d7d370ad1824d2d410876036f77342d9663d80f893b",
+          "properties": [
+            {
+              "name": "scan_source",
+              "value": "trivy"
+            },
+            {
+              "name": "scan_date",
+              "value": "2026-02-12T17:59:05+00:00"
+            }
+          ]
+        },
+        {
+          "bom-ref": "container:robotshop/rs-shipping",
+          "type": "container",
+          "name": "robotshop/rs-shipping",
+          "uri": "index.docker.io/robotshop/rs-shipping@sha256:89753ab489193286402c9486379da63c18a21d697b4fbd41246b68aacabfc6d3",
+          "tag": "latest",
+          "digest": "sha256:89753ab489193286402c9486379da63c18a21d697b4fbd41246b68aacabfc6d3",
+          "properties": [
+            {
+              "name": "scan_source",
+              "value": "trivy"
+            },
+            {
+              "name": "scan_date",
+              "value": "2026-02-12T17:58:18+00:00"
+            }
+          ]
+        },
+        {
+          "bom-ref": "container:robotshop/rs-user",
+          "type": "container",
+          "name": "robotshop/rs-user",
+          "uri": "index.docker.io/robotshop/rs-user@sha256:ea509182c180d20340a9427d8320f35085effdb4ed77b15275022d17bdd1fcf7",
+          "tag": "latest",
+          "digest": "sha256:ea509182c180d20340a9427d8320f35085effdb4ed77b15275022d17bdd1fcf7",
+          "properties": [
+            {
+              "name": "scan_source",
+              "value": "trivy"
+            },
+            {
+              "name": "scan_date",
+              "value": "2026-02-12T17:56:18+00:00"
+            }
+          ]
+        },
+        {
+          "bom-ref": "container:robotshop/rs-web",
+          "type": "container",
+          "name": "robotshop/rs-web",
+          "uri": "index.docker.io/robotshop/rs-web@sha256:b3c20d4a22f2875397726d2184062360bb2ab9c8776beffca7c2e7b3652893bc",
+          "tag": "latest",
+          "digest": "sha256:b3c20d4a22f2875397726d2184062360bb2ab9c8776beffca7c2e7b3652893bc",
+          "properties": [
+            {
+              "name": "scan_source",
+              "value": "trivy"
+            },
+            {
+              "name": "scan_date",
+              "value": "2026-02-12T17:55:38+00:00"
+            }
+          ]
+        },
+        {
+          "bom-ref": "repository:coderepo:github:robot-shop",
+          "type": "code",
+          "name": "robot-shop",
+          "purl": "https://github.com/instana/robot-shop",
+          "properties": [
+            {
+              "name": "version_control",
+              "value": "github"
+            },
+            {
+              "name": "scan_source",
+              "value": "trivy"
+            },
+            {
+              "name": "scan_date",
+              "value": "2026-02-16T06:34:25+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "container:robotshop/rs-cart",
+      "dependsOn": [
+        "repository:coderepo:github:robot-shop"
+      ]
+    },
+    {
+      "ref": "container:robotshop/rs-mysql-db",
+      "dependsOn": [
+        "repository:coderepo:github:robot-shop"
+      ]
+    },
+    {
+      "ref": "container:robotshop/rs-shipping",
+      "dependsOn": [
+        "repository:coderepo:github:robot-shop"
+      ]
+    },
+    {
+      "ref": "container:robotshop/rs-user",
+      "dependsOn": [
+        "repository:coderepo:github:robot-shop"
+      ]
+    },
+    {
+      "ref": "container:robotshop/rs-web",
+      "dependsOn": [
+        "repository:coderepo:github:robot-shop"
+      ]
+    }
+  ]
+}

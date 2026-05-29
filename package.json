@@ -1,0 +1,34 @@
+{
+  "name": "concert-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for IBM Concert - Upload SBOMs and vulnerability scan reports",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "concert-mcp-server": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node build/index.js",
+    "dev": "tsc && node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "concert",
+    "sbom",
+    "vulnerability",
+    "security"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "form-data": "^4.0.1",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

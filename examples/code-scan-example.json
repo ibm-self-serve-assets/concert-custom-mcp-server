@@ -1,0 +1,173 @@
+{
+  "matches": [
+    {
+      "vulnerability": {
+        "id": "CVE-2023-5678",
+        "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-5678",
+        "namespace": "github:language:javascript",
+        "severity": "Critical",
+        "urls": [
+          "https://github.com/advisories/GHSA-xxxx-yyyy-zzzz"
+        ],
+        "description": "Prototype pollution vulnerability in lodash",
+        "cvss": [
+          {
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "metrics": {
+              "baseScore": 9.8,
+              "exploitabilityScore": 3.9,
+              "impactScore": 5.9
+            }
+          }
+        ],
+        "fix": {
+          "versions": [
+            "4.17.21"
+          ],
+          "state": "fixed"
+        }
+      },
+      "relatedVulnerabilities": [
+        {
+          "id": "GHSA-xxxx-yyyy-zzzz",
+          "dataSource": "https://github.com/advisories/GHSA-xxxx-yyyy-zzzz",
+          "namespace": "github:language:javascript",
+          "severity": "Critical",
+          "urls": [
+            "https://github.com/advisories/GHSA-xxxx-yyyy-zzzz"
+          ],
+          "description": "Prototype pollution in lodash",
+          "cvss": []
+        }
+      ],
+      "matchDetails": [
+        {
+          "type": "exact-direct-match",
+          "matcher": "javascript-matcher",
+          "searchedBy": {
+            "language": "javascript",
+            "namespace": "github:language:javascript",
+            "package": {
+              "name": "lodash",
+              "version": "4.17.20"
+            }
+          },
+          "found": {
+            "versionConstraint": "< 4.17.21 (unknown)"
+          }
+        }
+      ],
+      "artifact": {
+        "name": "lodash",
+        "version": "4.17.20",
+        "type": "npm",
+        "locations": [
+          {
+            "path": "/app/package-lock.json"
+          }
+        ],
+        "language": "javascript",
+        "licenses": [
+          "MIT"
+        ],
+        "cpes": [
+          "cpe:2.3:a:lodash:lodash:4.17.20:*:*:*:*:node.js:*:*"
+        ],
+        "purl": "pkg:npm/lodash@4.17.20"
+      }
+    },
+    {
+      "vulnerability": {
+        "id": "CVE-2023-9999",
+        "dataSource": "https://nvd.nist.gov/vuln/detail/CVE-2023-9999",
+        "namespace": "github:language:javascript",
+        "severity": "High",
+        "urls": [
+          "https://nvd.nist.gov/vuln/detail/CVE-2023-9999"
+        ],
+        "description": "Regular expression denial of service in minimatch",
+        "cvss": [
+          {
+            "version": "3.1",
+            "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+            "metrics": {
+              "baseScore": 7.5,
+              "exploitabilityScore": 3.9,
+              "impactScore": 3.6
+            }
+          }
+        ],
+        "fix": {
+          "versions": [
+            "3.0.5"
+          ],
+          "state": "fixed"
+        }
+      },
+      "relatedVulnerabilities": [],
+      "matchDetails": [
+        {
+          "type": "exact-indirect-match",
+          "matcher": "javascript-matcher",
+          "searchedBy": {
+            "language": "javascript",
+            "namespace": "github:language:javascript",
+            "package": {
+              "name": "minimatch",
+              "version": "3.0.4"
+            }
+          },
+          "found": {
+            "versionConstraint": "< 3.0.5 (unknown)"
+          }
+        }
+      ],
+      "artifact": {
+        "name": "minimatch",
+        "version": "3.0.4",
+        "type": "npm",
+        "locations": [
+          {
+            "path": "/app/package-lock.json"
+          }
+        ],
+        "language": "javascript",
+        "licenses": [
+          "ISC"
+        ],
+        "cpes": [
+          "cpe:2.3:a:minimatch_project:minimatch:3.0.4:*:*:*:*:node.js:*:*"
+        ],
+        "purl": "pkg:npm/minimatch@3.0.4"
+      }
+    }
+  ],
+  "source": {
+    "type": "directory",
+    "target": "/app"
+  },
+  "distro": {
+    "name": "",
+    "version": "",
+    "idLike": []
+  },
+  "descriptor": {
+    "name": "grype",
+    "version": "0.65.0",
+    "configuration": {
+      "output": "json",
+      "file": "",
+      "quiet": false,
+      "search": {
+        "scope": "all-layers"
+      }
+    },
+    "db": {
+      "built": "2024-01-15T08:15:56Z",
+      "schemaVersion": 5,
+      "location": "/Users/user/Library/Caches/grype/db/5",
+      "checksum": "sha256:abc123"
+    }
+  }
+}

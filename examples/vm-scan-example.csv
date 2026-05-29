@@ -1,0 +1,6 @@
+CVE ID,Severity,Package,Version,Fixed Version,Description
+CVE-2023-1234,High,openssl,1.1.1f,1.1.1f-1ubuntu2.1,OpenSSL vulnerability allowing remote code execution
+CVE-2023-5678,Critical,kernel,5.4.0-42,5.4.0-48,Linux kernel privilege escalation vulnerability
+CVE-2023-9999,Medium,curl,7.68.0,7.68.0-1ubuntu2.5,CURL buffer overflow vulnerability
+CVE-2024-0001,Low,bash,5.0-6ubuntu1,5.0-6ubuntu1.1,Bash command injection vulnerability
+CVE-2024-0002,High,systemd,245.4-4ubuntu3,245.4-4ubuntu3.15,Systemd privilege escalation
